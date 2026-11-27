@@ -1,3 +1,4 @@
+![student-toolkit banner](banner.png)
 # student-toolkit
 
 Small helpers for grades and temperature conversion.
